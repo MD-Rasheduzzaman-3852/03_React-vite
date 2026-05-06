@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>React + Vite + npm Notes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      color: #38bdf8;
+    }
+    section {
+      padding: 20px;
+      border-bottom: 1px solid #334155;
+    }
+    h2 {
+      color: #22c55e;
+    }
+    pre {
+      background: #020617;
+      padding: 12px;
+      overflow-x: auto;
+      border-radius: 8px;
+    }
+    code {
+      color: #facc15;
+    }
+    .card {
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>React + Vite + npm Notes</h1>
+  <p>Simple Guide for Beginners</p>
+</header>
+
+<section>
+  <h2>⚠️ Problem with CDN</h2>
+  <div class="card">
+    Using React, ReactDOM, and Babel via CDN downloads full libraries including unnecessary code.<br/>
+    👉 This slows down production performance.
+  </div>
+</section>
+
+<section>
+  <h2>⚡ Solution: Use Vite</h2>
+  <div class="card">
+    Vite bundles and compresses your code for production.<br/>
+    It removes unnecessary parts and improves performance.
+  </div>
+</section>
+
+<section>
+  <h2>📦 What is npm?</h2>
+  <div class="card">
+    npm (Node Package Manager) is a registry of JavaScript packages.<br/>
+    It helps install and manage dependencies easily.
+  </div>
+</section>
+
+<section>
+  <h2>📄 package.json Example</h2>
+  <pre><code>{
+  "name": "vitesetup",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "vite": "^8.0.10"
+  }
+}</code></pre>
+</section>
+
+<section>
+  <h2>📌 dependencies vs devDependencies</h2>
+  <div class="card">
+    <b>dependencies:</b> Needed in production (React, ReactDOM)<br/>
+    <b>devDependencies:</b> Only for development (Vite)
+  </div>
+</section>
+
+<section>
+  <h2>📁 Why so many files after installing Vite?</h2>
+  <div class="card">
+    Vite depends on many other packages.<br/>
+    These are called <b>dependencies of dependencies</b>.<br/>
+    👉 That’s why node_modules becomes large.
+  </div>
+</section>
+
+<section>
+  <h2>🔗 What is a Dependency?</h2>
+  <div class="card">
+    A dependency is external code your app needs.<br/><br/>
+    Example:
+    <ul>
+      <li>Write your own time logic ❌</li>
+      <li>Use a library ✅</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>🔢 Versioning</h2>
+  <div class="card">
+    <b>Patch:</b> Bug fixes<br/>
+    <b>Minor:</b> Small features<br/>
+    <b>Major:</b> Big changes
+  </div>
+</section>
+
+<section>
+  <h2>📊 Version Symbols</h2>
+  <pre><code>^1.2.3 → Minor + Patch
+~1.2.3 → Patch only
+1.2.3 → Exact version
+* → Any version (risky)</code></pre>
+</section>
+
+<section>
+  <h2>🔒 package-lock.json</h2>
+  <div class="card">
+    Locks exact versions to ensure consistent builds.<br/><br/>
+    Contains:
+    <ul>
+      <li><b>version</b></li>
+      <li><b>resolved</b> (download URL)</li>
+      <li><b>integrity</b> (security hash)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>🚀 Run Your App</h2>
+  <pre><code>npm run dev
+npm run build</code></pre>
+
+  <pre><code>"scripts": {
+  "dev": "vite",
+  "build": "vite build"
+}</code></pre>
+</section>
+
+<section>
+  <h2>🧠 Summary</h2>
+  <div class="card">
+    ✔ CDN is simple but not optimized<br/>
+    ✔ Vite improves performance<br/>
+    ✔ npm manages dependencies<br/>
+    ✔ package.json tracks packages<br/>
+    ✔ package-lock.json locks versions
+  </div>
+</section>
+
+<footer>
+  Made for sharing 🚀
+</footer>
+
+</body>
+</html>
